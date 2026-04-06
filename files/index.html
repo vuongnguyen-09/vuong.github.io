@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FIFA World Cup 2026 — USA · Mexico · Canada</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-home">
+
+<!-- ── NAV ── -->
+<nav class="nav" id="nav">
+  <div class="nav-logo">
+    <span class="logo-ball">⚽</span>
+    <span>WC<em>2026</em></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="teams.html">Teams</a></li>
+    <li><a href="venues.html">Venues</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleNav()">☰</button>
+</nav>
+
+<!-- ── HERO ── -->
+<header class="hero">
+  <div class="hero-bg">
+    <div class="grass-lines"></div>
+    <div class="flare f1"></div>
+    <div class="flare f2"></div>
+    <div class="flare f3"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-pre animate-in" style="--d:0.1s">THE WORLD'S GREATEST EVENT</p>
+    <h1 class="hero-title animate-in" style="--d:0.25s">
+      <span>FIFA</span>
+      <span class="big">WORLD</span>
+      <span class="big gold">CUP</span>
+      <span class="year">2026</span>
+    </h1>
+    <div class="hero-hosts animate-in" style="--d:0.5s">
+      <img src="https://flagcdn.com/w40/us.png" alt="USA" title="United States"/>
+      <span>+</span>
+      <img src="https://flagcdn.com/w40/mx.png" alt="Mexico" title="Mexico"/>
+      <span>+</span>
+      <img src="https://flagcdn.com/w40/ca.png" alt="Canada" title="Canada"/>
+    </div>
+    <p class="hero-dates animate-in" style="--d:0.65s">June 11 — July 19, 2026</p>
+    <div class="hero-cta animate-in" style="--d:0.8s">
+      <a href="teams.html" class="btn btn-primary">Explore Teams</a>
+      <a href="venues.html" class="btn btn-ghost">View Stadiums</a>
+    </div>
+  </div>
+  <div class="hero-scroll">↓ Scroll to explore</div>
+</header>
+
+<!-- ── ANTHEM AUDIO ── -->
+<section class="anthem-bar">
+  <div class="anthem-inner">
+    <span class="anthem-icon">🎵</span>
+    <div class="anthem-text">
+      <strong>Official World Cup Anthem</strong>
+      <small>Feel the beat of the beautiful game</small>
+    </div>
+    <audio id="anthemAudio" controls preload="none">
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg"/>
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+</section>
+
+<!-- ── COUNTDOWN ── -->
+<section class="section countdown-section">
+  <p class="section-label">TIME REMAINING</p>
+  <h2 class="section-title">Kickoff Countdown</h2>
+  <div class="countdown" id="countdown">
+    <div class="cd-block"><span id="cd-days">00</span><label>Days</label></div>
+    <div class="cd-sep">:</div>
+    <div class="cd-block"><span id="cd-hours">00</span><label>Hours</label></div>
+    <div class="cd-sep">:</div>
+    <div class="cd-block"><span id="cd-mins">00</span><label>Minutes</label></div>
+    <div class="cd-sep">:</div>
+    <div class="cd-block"><span id="cd-secs">00</span><label>Seconds</label></div>
+  </div>
+  <p class="countdown-sub">Opening match: Mexico vs. TBD · Estadio Azteca, Mexico City</p>
+</section>
+
+<!-- ── STATS STRIP ── -->
+<section class="stats-strip">
+  <div class="stat">
+    <span class="stat-num">48</span>
+    <span class="stat-label">Teams</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">104</span>
+    <span class="stat-label">Matches</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">16</span>
+    <span class="stat-label">Host Cities</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">3</span>
+    <span class="stat-label">Nations</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num">5B+</span>
+    <span class="stat-label">Global Viewers</span>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section class="section about-section">
+  <div class="about-grid">
+    <div class="about-text">
+      <p class="section-label">HISTORY IN THE MAKING</p>
+      <h2 class="section-title">A World Cup<br/>Like No Other</h2>
+      <p>For the first time in history, three nations — the <strong>United States</strong>, <strong>Mexico</strong>, and <strong>Canada</strong> — unite to host the FIFA World Cup 2026. With 48 teams and 104 matches, this is the largest World Cup ever staged.</p>
+      <p>From the electric atmosphere of MetLife Stadium in New York to the iconic Estadio Azteca in Mexico City, football's greatest tournament will captivate billions across every continent.</p>
+      <ul class="about-list">
+        <li>🏆 First-ever tri-nation World Cup</li>
+        <li>⚽ 48 nations, 6 confederations</li>
+        <li>🏟 16 world-class stadiums</li>
+        <li>🎉 Grand Final: July 19, New York/New Jersey</li>
+      </ul>
+    </div>
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1546608235-3310a2494cdf?w=600&q=80" alt="Football stadium" loading="lazy"/>
+      <div class="about-badge">
+        <strong>FINAL</strong>
+        <span>July 19, 2026</span>
+        <small>MetLife Stadium · NY/NJ</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MASCOTS ── -->
+<section class="section mascots-section">
+  <p class="section-label">OFFICIAL MASCOTS</p>
+  <h2 class="section-title">Meet the Trio</h2>
+  <div class="mascots-grid">
+    <div class="mascot-card">
+      <div class="mascot-emoji">🦌</div>
+      <h3>Maple</h3>
+      <p class="mascot-country">🇨🇦 Canada</p>
+      <p>The friendly moose representing Canada's spirit of unity and natural beauty.</p>
+    </div>
+    <div class="mascot-card featured">
+      <div class="mascot-emoji">🐆</div>
+      <h3>Zayu</h3>
+      <p class="mascot-country">🇲🇽 Mexico</p>
+      <p>The fierce jaguar embodying Mexico's rich cultural heritage and passion for football.</p>
+    </div>
+    <div class="mascot-card">
+      <div class="mascot-emoji">🦅</div>
+      <h3>Clutch</h3>
+      <p class="mascot-country">🇺🇸 USA</p>
+      <p>The bold bald eagle soaring high, representing American strength and ambition.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── QUICK NAV CARDS ── -->
+<section class="section quick-nav">
+  <div class="qn-card" onclick="location.href='teams.html'">
+    <div class="qn-bg" style="background:linear-gradient(135deg,#1a1a2e,#16213e)"></div>
+    <span class="qn-icon">🌍</span>
+    <h3>Teams & Groups</h3>
+    <p>Explore all 48 qualified nations and their group stage draws</p>
+    <span class="qn-arrow">→</span>
+  </div>
+  <div class="qn-card" onclick="location.href='venues.html'">
+    <div class="qn-bg" style="background:linear-gradient(135deg,#2d1b00,#5a3700)"></div>
+    <span class="qn-icon">🏟</span>
+    <h3>Stadiums & Venues</h3>
+    <p>Discover the 16 iconic venues across three nations</p>
+    <span class="qn-arrow">→</span>
+  </div>
+</section>
+
+<!-- ── MATCH BALL ── -->
+<section class="section ball-section">
+  <div class="ball-content">
+    <div class="ball-img-wrap">
+      <div class="ball-spin">⚽</div>
+    </div>
+    <div class="ball-text">
+      <p class="section-label">OFFICIAL MATCH BALL</p>
+      <h2>Trionda</h2>
+      <p>Named from the Spanish word meaning <em>"three waves"</em>, the Adidas Trionda features a red, green, and blue colour scheme paying homage to the three host nations. It includes connected ball technology to assist VAR with AI-powered decision making.</p>
+      <p class="ball-maker">Manufactured by <strong>Adidas</strong> — Official FIFA Partner</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">⚽ WC<em>2026</em></div>
+    <p>FIFA World Cup 2026™ — June 11 to July 19, 2026</p>
+    <p class="footer-hosts">🇺🇸 United States · 🇲🇽 Mexico · 🇨🇦 Canada</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="teams.html">Teams</a>
+      <a href="venues.html">Venues</a>
+    </nav>
+    <p class="footer-copy">Fan site — Not officially affiliated with FIFA. All trademarks belong to their respective owners.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

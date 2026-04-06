@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teams & Groups — FIFA World Cup 2026</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-teams">
+
+<nav class="nav" id="nav">
+  <div class="nav-logo">
+    <span class="logo-ball">⚽</span>
+    <span>WC<em>2026</em></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="teams.html" class="active">Teams</a></li>
+    <li><a href="venues.html">Venues</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleNav()">☰</button>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero teams-hero">
+  <div class="hero-bg">
+    <div class="grass-lines"></div>
+    <div class="flare f1"></div>
+    <div class="flare f2"></div>
+  </div>
+  <div class="page-hero-content">
+    <p class="section-label animate-in" style="--d:0.1s">48 NATIONS · 6 CONFEDERATIONS</p>
+    <h1 class="animate-in" style="--d:0.25s">Teams &<br/>Groups</h1>
+    <p class="animate-in" style="--d:0.4s">The greatest nations on earth, competing for football's ultimate prize.</p>
+  </div>
+</div>
+
+<!-- FORMAT EXPLAINER -->
+<section class="section format-section">
+  <div class="format-grid">
+    <div class="format-step">
+      <div class="fs-num">12</div>
+      <h3>Groups</h3>
+      <p>4 teams per group. Top 2 + 8 best 3rd-place teams advance.</p>
+    </div>
+    <div class="format-step">
+      <div class="fs-num">32</div>
+      <h3>Round of 32</h3>
+      <p>First-ever knockout stage of 32 — a brand-new format!</p>
+    </div>
+    <div class="format-step">
+      <div class="fs-num">104</div>
+      <h3>Total Matches</h3>
+      <p>40 more games than Qatar 2022. Maximum football.</p>
+    </div>
+    <div class="format-step">
+      <div class="fs-num">1</div>
+      <h3>Champion</h3>
+      <p>One nation will lift the trophy on July 19 in New York.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONFEDERATION FILTER -->
+<section class="section teams-section">
+  <div class="filter-bar">
+    <button class="filter-btn active" data-conf="all">All</button>
+    <button class="filter-btn" data-conf="UEFA">UEFA</button>
+    <button class="filter-btn" data-conf="CAF">CAF</button>
+    <button class="filter-btn" data-conf="CONMEBOL">CONMEBOL</button>
+    <button class="filter-btn" data-conf="AFC">AFC</button>
+    <button class="filter-btn" data-conf="CONCACAF">CONCACAF</button>
+    <button class="filter-btn" data-conf="OFC">OFC</button>
+  </div>
+
+  <div class="teams-grid" id="teamsGrid"></div>
+</section>
+
+<!-- GROUP STAGE -->
+<section class="section groups-section">
+  <p class="section-label">FINAL DRAW · December 5, 2025 · Washington D.C.</p>
+  <h2 class="section-title">Group Stage</h2>
+  <div class="groups-grid" id="groupsGrid"></div>
+</section>
+
+<!-- TROPHY SECTION -->
+<section class="section trophy-section">
+  <div class="trophy-content">
+    <div class="trophy-text">
+      <p class="section-label">THE ULTIMATE PRIZE</p>
+      <h2>The FIFA World Cup Trophy</h2>
+      <p>Cast in 18-carat gold, the trophy stands 36.8 cm tall and weighs 6.175 kg. Designed by Italian sculptor Silvio Gazzaniga in 1971, it depicts two human figures holding up the Earth.</p>
+      <p>Argentina are the defending champions, having won their third title in Qatar 2022 on penalties against France in one of the greatest finals ever played.</p>
+      <div class="recent-winners">
+        <h4>Recent Champions</h4>
+        <div class="winners-row">
+          <div class="winner"><img src="https://flagcdn.com/w40/ar.png" alt="Argentina"/><span>2022</span><strong>Argentina</strong></div>
+          <div class="winner"><img src="https://flagcdn.com/w40/fr.png" alt="France"/><span>2018</span><strong>France</strong></div>
+          <div class="winner"><img src="https://flagcdn.com/w40/de.png" alt="Germany"/><span>2014</span><strong>Germany</strong></div>
+          <div class="winner"><img src="https://flagcdn.com/w40/es.png" alt="Spain"/><span>2010</span><strong>Spain</strong></div>
+        </div>
+      </div>
+    </div>
+    <div class="trophy-visual">
+      <div class="trophy-glow"></div>
+      <div class="trophy-emoji">🏆</div>
+      <p class="trophy-caption">FIFA World Cup Trophy<br/><small>18-carat gold · 6.175 kg</small></p>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIO SECTION -->
+<section class="section audio-section">
+  <p class="section-label">ATMOSPHERE</p>
+  <h2 class="section-title">Feel the Roar</h2>
+  <div class="audio-cards">
+    <div class="audio-card">
+      <div class="audio-icon">🏟</div>
+      <div class="audio-info">
+        <strong>Stadium Ambience</strong>
+        <small>80,000 fans chanting</small>
+      </div>
+      <audio controls preload="none">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg"/>
+      </audio>
+    </div>
+    <div class="audio-card">
+      <div class="audio-icon">🎺</div>
+      <div class="audio-info">
+        <strong>Pre-match Music</strong>
+        <small>Tournament fanfare</small>
+      </div>
+      <audio controls preload="none">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg"/>
+      </audio>
+    </div>
+    <div class="audio-card">
+      <div class="audio-icon">⚽</div>
+      <div class="audio-info">
+        <strong>Kick-off Whistle</strong>
+        <small>The moment it all begins</small>
+      </div>
+      <audio controls preload="none">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg"/>
+      </audio>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">⚽ WC<em>2026</em></div>
+    <p>FIFA World Cup 2026™ — June 11 to July 19, 2026</p>
+    <p class="footer-hosts">🇺🇸 United States · 🇲🇽 Mexico · 🇨🇦 Canada</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="teams.html">Teams</a>
+      <a href="venues.html">Venues</a>
+    </nav>
+    <p class="footer-copy">Fan site — Not officially affiliated with FIFA.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

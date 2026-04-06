@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Venues & Stadiums — FIFA World Cup 2026</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-venues">
+
+<nav class="nav" id="nav">
+  <div class="nav-logo">
+    <span class="logo-ball">⚽</span>
+    <span>WC<em>2026</em></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="teams.html">Teams</a></li>
+    <li><a href="venues.html" class="active">Venues</a></li>
+  </ul>
+  <button class="nav-toggle" onclick="toggleNav()">☰</button>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero venues-hero">
+  <div class="hero-bg">
+    <div class="grass-lines"></div>
+    <div class="flare f1"></div>
+    <div class="flare f3"></div>
+  </div>
+  <div class="page-hero-content">
+    <p class="section-label animate-in" style="--d:0.1s">16 CITIES · 3 NATIONS</p>
+    <h1 class="animate-in" style="--d:0.25s">Stadiums &<br/>Venues</h1>
+    <p class="animate-in" style="--d:0.4s">Iconic arenas across North America will host the greatest show on Earth.</p>
+  </div>
+</div>
+
+<!-- REGION FILTER -->
+<section class="section venues-section">
+  <div class="filter-bar">
+    <button class="filter-btn active" data-region="all">All Regions</button>
+    <button class="filter-btn" data-region="east">🌅 Eastern</button>
+    <button class="filter-btn" data-region="central">🌵 Central</button>
+    <button class="filter-btn" data-region="west">🌊 Western</button>
+  </div>
+  <div class="venues-grid" id="venuesGrid"></div>
+</section>
+
+<!-- MAP VISUAL -->
+<section class="section map-section">
+  <p class="section-label">GEOGRAPHIC DISTRIBUTION</p>
+  <h2 class="section-title">Three Regions</h2>
+  <div class="region-cards">
+    <div class="region-card east">
+      <h3>🌅 Eastern Region</h3>
+      <ul>
+        <li>🇺🇸 New York / New Jersey <span class="final-badge">FINAL</span></li>
+        <li>🇺🇸 Boston</li>
+        <li>🇺🇸 Philadelphia</li>
+        <li>🇺🇸 Atlanta</li>
+        <li>🇺🇸 Miami</li>
+        <li>🇨🇦 Toronto</li>
+      </ul>
+    </div>
+    <div class="region-card central">
+      <h3>🌵 Central Region</h3>
+      <ul>
+        <li>🇲🇽 Mexico City <span class="open-badge">OPENER</span></li>
+        <li>🇲🇽 Guadalajara</li>
+        <li>🇲🇽 Monterrey</li>
+        <li>🇺🇸 Houston</li>
+        <li>🇺🇸 Dallas</li>
+        <li>🇺🇸 Kansas City</li>
+      </ul>
+    </div>
+    <div class="region-card west">
+      <h3>🌊 Western Region</h3>
+      <ul>
+        <li>🇺🇸 Los Angeles</li>
+        <li>🇺🇸 San Francisco Bay Area</li>
+        <li>🇺🇸 Seattle</li>
+        <li>🇨🇦 Vancouver</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SPOTLIGHT STADIUMS -->
+<section class="section spotlight-section">
+  <p class="section-label">STADIUM SPOTLIGHTS</p>
+  <h2 class="section-title">Iconic Arenas</h2>
+  <div class="spotlight-grid">
+    <div class="spotlight-card" style="--img:url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=700&q=80')">
+      <div class="spotlight-overlay">
+        <span class="country-flag">🇺🇸</span>
+        <h3>MetLife Stadium</h3>
+        <p>New York / New Jersey</p>
+        <p class="cap">82,500 capacity</p>
+        <div class="spotlight-badge final-badge">🏆 FINAL</div>
+      </div>
+    </div>
+    <div class="spotlight-card" style="--img:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=700&q=80')">
+      <div class="spotlight-overlay">
+        <span class="country-flag">🇲🇽</span>
+        <h3>Estadio Azteca</h3>
+        <p>Mexico City</p>
+        <p class="cap">87,523 capacity</p>
+        <div class="spotlight-badge open-badge">⚽ OPENER</div>
+      </div>
+    </div>
+    <div class="spotlight-card" style="--img:url('https://images.unsplash.com/photo-1550710598-4a1f7ead11a2?w=700&q=80')">
+      <div class="spotlight-overlay">
+        <span class="country-flag">🇺🇸</span>
+        <h3>Rose Bowl</h3>
+        <p>Los Angeles</p>
+        <p class="cap">88,565 capacity</p>
+      </div>
+    </div>
+    <div class="spotlight-card" style="--img:url('https://images.unsplash.com/photo-1540747913346-19212a2cfaf0?w=700&q=80')">
+      <div class="spotlight-overlay">
+        <span class="country-flag">🇨🇦</span>
+        <h3>BC Place</h3>
+        <p>Vancouver</p>
+        <p class="cap">54,500 capacity</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVEL TIPS -->
+<section class="section travel-section">
+  <p class="section-label">FOR FANS</p>
+  <h2 class="section-title">Getting There</h2>
+  <div class="travel-grid">
+    <div class="travel-card">
+      <div class="travel-icon">✈️</div>
+      <h3>Fly</h3>
+      <p>All 16 host cities have major international airports. Book early — flights fill up fast during the tournament.</p>
+    </div>
+    <div class="travel-card">
+      <div class="travel-icon">🚂</div>
+      <h3>Train</h3>
+      <p>Amtrak connects many eastern US cities. VIA Rail covers Canadian venues. A scenic and stress-free option.</p>
+    </div>
+    <div class="travel-card">
+      <div class="travel-icon">🚗</div>
+      <h3>Drive</h3>
+      <p>Road trips between cities are popular. Venues have ample parking, though public transit is recommended.</p>
+    </div>
+    <div class="travel-card">
+      <div class="travel-icon">🎫</div>
+      <h3>Tickets</h3>
+      <p>Purchase tickets exclusively through FIFA's official portal. Beware of unauthorized resellers and scams.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AMBIENT AUDIO -->
+<section class="section ambient-section">
+  <div class="ambient-inner">
+    <div class="ambient-visual">
+      <div class="pulse-ring r1"></div>
+      <div class="pulse-ring r2"></div>
+      <div class="pulse-ring r3"></div>
+      <span class="ambient-icon">🔊</span>
+    </div>
+    <div class="ambient-text">
+      <p class="section-label">STADIUM SOUNDS</p>
+      <h3>Hear the Atmosphere</h3>
+      <p>Experience the electric buzz of a World Cup venue</p>
+      <audio controls preload="none" class="ambient-audio">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3" type="audio/mpeg"/>
+      </audio>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">⚽ WC<em>2026</em></div>
+    <p>FIFA World Cup 2026™ — June 11 to July 19, 2026</p>
+    <p class="footer-hosts">🇺🇸 United States · 🇲🇽 Mexico · 🇨🇦 Canada</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="teams.html">Teams</a>
+      <a href="venues.html">Venues</a>
+    </nav>
+    <p class="footer-copy">Fan site — Not officially affiliated with FIFA.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
